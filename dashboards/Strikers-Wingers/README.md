@@ -123,4 +123,4 @@ Summary highlighting the player’s key season metrics, contributions in build-u
 Contact
 
 For questions, suggestions, or collaboration opportunities, contact:
-Gonçalo Torrã0 – goncalo.torrao30@gmail.com
+Gonçalo Torrão – goncalo.torrao30@gmail.com
