@@ -1,7 +1,7 @@
 # Carlos Forbs Analytical Dashboard
 
 ## Author
-**Gonçalo Torrã0**  
+**Gonçalo Torrão**  
 Email: goncalo.torrao30@gmail.com  
 Date: 2025-11-11  
 
