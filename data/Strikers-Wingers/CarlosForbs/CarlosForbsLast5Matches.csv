@@ -1,0 +1,15 @@
+﻿;;;;;;;;;;;Performance;;;;;;;;;;;;Expected;;;SCA;;Passes;;;;Carries;;Take-Ons;;
+Date;Day;Comp;Round;Venue;Result;Squad;Opponent;Start;Pos;Min;Gls;Ast;PK;PKatt;Sh;SoT;CrdY;CrdR;Touches;Tkl;Int;Blocks;xG;npxG;xAG;SCA;GCA;Cmp;Att;Cmp%;PrgP;Carries;PrgC;TOAtt;TOSuc;Match Report
+09/11/2025;Sun;Pro League A;Regular season;Away;L 0–1;Club Brugge;Anderlecht;Y;RW;59;0;0;0;0;0;0;0;0;23;2;0;0;0.0;0.0;0.1;2;0;11;15;73.3;1;13;0;3;0;Match Report
+05/11/2025;Wed;Champions Lg;League phase;Home;D 3–3;Club Brugge;Barcelona;Y;RW;77;2;1;0;0;3;2;0;0;22;2;1;0;1.4;1.4;0.5;2;2;9;10;90.0;2;17;5;2;0;Match Report
+01/11/2025;Sat;Pro League A;Regular season;Home;W 2–1;Club Brugge;Dender;Y;RW;78;0;1;0;0;1;0;0;0;56;1;0;0;0.0;0.0;0.2;6;1;44;50;88.0;7;45;9;3;2;Match Report
+26/10/2025;Sun;Pro League A;Regular season;Away;W 1–0;Club Brugge;Antwerp;Y;RW;74;0;0;0;0;0;0;0;0;31;3;1;0;0.0;0.0;0.0;2;0;20;22;90.9;3;14;1;1;0;Match Report
+22/10/2025;Wed;Champions Lg;League phase;Away;L 0–4;Club Brugge;Bayern Munich;Y;RM;45;0;0;0;0;0;0;0;0;14;0;0;0;0.0;0.0;0.1;2;0;10;13;76.9;0;13;1;2;1;Match Report
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+Date;Comp;Venue;Result;Opponent;Tkl;Int;Blocks;TOSuc;xAG;;;;;;;;;;;;;;;;;;;;;;;;;;;
+09/11/2025;Pro League A;Away;L 0–1;Anderlecht;2;0;0;0;0.1;;;;;;;;;;;;;;;;;;;;;;;;;;;
+05/11/2025;Champions Lg;Home;D 3–3;Barcelona;2;1;0;0;0.5;;;;;;;;;;;;;;;;;;;;;;;;;;;
+01/11/2025;Pro League A;Home;W 2–1;Dender;1;0;0;2;0.2;;;;;;;;;;;;;;;;;;;;;;;;;;;
+26/10/2025;Pro League A;Away;W 1–0;Antwerp;3;1;0;0;0.0;;;;;;;;;;;;;;;;;;;;;;;;;;;
+22/10/2025;Champions Lg;Away;L 0–4;Bayern Munich;0;0;0;1;0.1;;;;;;;;;;;;;;;;;;;;;;;;;;;
