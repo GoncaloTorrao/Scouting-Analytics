@@ -87,7 +87,7 @@ This balance mirrors how top clubs merge human insight with performance analytic
 
 ## 👤 About Me
 
-My name is Gonçalo Torrão and I'm 21 years old. Football has always been a central part of my life.  
+My name is Gonçalo Torrão and I'm 22 years old. Football has always been a central part of my life.  
 I played for 12 years in youth football, which gave me a deep appreciation for the tactical, technical, and human aspects of the game. Over time, I developed a passion for following and evaluating players — especially from Portuguese youth academies — using platforms like ZeroZero, FPF and Instagram.  
 
 I also enjoy exploring the world of football management through Football Manager, where I have discovered and tracked many talented players, which contributed to my analytical mindset and curiosity for talent development.  
