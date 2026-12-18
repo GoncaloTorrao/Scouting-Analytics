@@ -23,7 +23,7 @@ Each report focuses on **technical, tactical, physical, and behavioral** dimensi
 
 | Player | Position | Club | Report Type | Status | Link |
 |---------|-----------|--------------------|--------------|--------|------|
-| João Veloso | CM | SL Benfica | Full Technical Report | ✅ Completed | [View Report](#) |
+| Carlos Forbs | RW | Club Brugge | Full Technical Report | ✅ Completed | [View Report](#) |
 |
 | — | — | — | — | — | — |
 
