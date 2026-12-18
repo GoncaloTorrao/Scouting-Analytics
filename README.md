@@ -23,9 +23,9 @@ Each report focuses on **technical, tactical, physical, and behavioral** dimensi
 
 | Player | Position | Club | Report Type | Status | Link |
 |---------|-----------|--------------------|--------------|--------|------|
-| Carlos Forbs | RW | Club Brugge | Full Technical Report | ✅ Completed | [View Report](reports/Strikers-Wingers/CarlosForbs/ScoutingReportCarlosForbs.docx) |
+| Carlos Forbs | RW | Club Brugge | Full Technical Report | ✅ Completed | [View Report](reports/Strikers-Wingers/CarlosForbs/ScoutingReportCarlosForbs.pdf) |
 |
-| — | — | — | — | — | — |
+
 
 > ⚠️ Some reports are private or anonymized to respect confidentiality and data protection principles.
 
