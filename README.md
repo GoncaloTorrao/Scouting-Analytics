@@ -102,7 +102,7 @@ This portfolio represents both my learning journey and my professional ambition 
 ## 📬 Contact
 
 For collaboration or professional inquiries:  
-📧 [[Email](goncalo.torrao30@gmail.com)]   
+📧 goncalo.torrao30@gmail.com 
 💼 [[LinkedIn](https://www.linkedin.com/in/gon%C3%A7alo-torr%C3%A3o-845a2626a/)]  
 
 ---
